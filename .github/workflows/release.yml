@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 jobs:
-  release-addon:
+  release-files:
     runs-on: ubuntu-24.04
 
     steps:
